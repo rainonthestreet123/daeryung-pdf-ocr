@@ -1,6 +1,9 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 streamlit
 pandas
 openpyxl
+torch
+torchvision
 easyocr
 opencv-python-headless
 pillow
